@@ -1,0 +1,7 @@
+vsphere_user = "administrator@cloudadda.local"
+vsphere_password = "Cloud@123$"
+vsphere_server = "192.168.201.11"
+datacenter = "Datacenter"
+datastore = "DataStore"
+network_name = "VLAN-220"
+iso_path = "rhel-9.2-x86_64-dvd.iso"
